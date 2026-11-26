@@ -4,7 +4,7 @@ _realname=viber
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=29.5.0.0
+pkgver=29.7.0.0
 pkgrel=1
 pkgdesc="Free messages and calls in any country"
 url="https://www.viber.com/download/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}" "app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("ViberSetup.msi::https://download.cdn.viber.com/desktop/windows/${pkgver/.0.0/.0}/ViberSetup.msi")
-sha512sums=('6f7e17a78e80df16d899304de8bea9d1f55241c75bbdbfd4e841a7855301481c98756516c5cb133e7e1484505e3e22d575c5e2c6259fac5437c2b3758e68970d')
+sha512sums=('04560c55d8d8a92a1d5f256e137de3319f86df0c4978baaf4ea9cec88d5c1f1072f533c335f31c63bb31c10d162ede41a4f25f0e8f5d9e2bd01fe043b65b4bfd')
 noextract=("ViberSetup.msi")
 
 _rmmsdll() {

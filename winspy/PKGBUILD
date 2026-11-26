@@ -33,7 +33,7 @@ _realname=winspy++
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=1.9.3
+pkgver=1.10.0
 pkgrel=1
 pkgdesc="Select and view the properties of any window in the system"
 url="https://www.catch22.net/projects/winspy/"
@@ -45,7 +45,7 @@ conflicts=("app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("WinSpy_Release_x64.zip::https@subdir://github.com/strobejb/winspy/releases/download/v${pkgver}/WinSpy_Release_x64.zip")
-sha512sums=('b4f30464de99c6431f6dd5807dc713b41e55d20ca008f66439c6a3a690cf4473822aa40f5990a4e6b20d6d83565ed25a734541404bbd30b704feafe270e026e4')
+sha512sums=('422b48d332a2b11e4490f78da44bb4fda9557ddd0999b9013ecf70a4c21eabc3a4144d24223db7b2257340dd43f9a73b8370e63dc82d501d73929093ff159506')
 noextract=()
 
 package() {

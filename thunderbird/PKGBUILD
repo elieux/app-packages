@@ -4,7 +4,7 @@ _realname=thunderbird
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=160.0
+pkgver=161.0
 pkgrel=1
 pkgdesc="Standalone, easy to customize mail/news reader"
 url="https://www.thunderbird.net/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}" "app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("Thunderbird_Setup.exe::https://ftp.mozilla.org/pub/thunderbird/releases/${pkgver}/win64/en-US/Thunderbird%20Setup%20${pkgver}.exe")
-sha512sums=('9fd513d946cd1e49964d33542454bb1e0493cb1b7be8a6753f18130254db1d6c06d20ac1847e02076464dedf678cdc15e668c2c010cea16b07e06376b9ef6021')
+sha512sums=('57448a7d296293dd5668e3b07b1f3aea8e16e6f8805bc7d39389c8f4d3c94995b2eb3aaffd791037fcacb564505c40b6ca79d7aea1d778fcd3bf6c388822732c')
 noextract=("Thunderbird_Setup.exe")
 
 _rmmsdll() {

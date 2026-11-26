@@ -4,7 +4,7 @@ _realname=element
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=1.12.35
+pkgver=1.12.36
 pkgrel=1
 pkgdesc="A glossy Matrix collaboration client for desktop"
 url="https://element.io/download"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("Element_Setup.exe::https://packages.element.io/desktop/install/win32/x64/Element%20Setup%20${pkgver}.exe")
-sha512sums=('8ab8ef3bc0cd6ab5e7a52b33a38b04246dce60c03aaaffb69067d3005a4d1e638ce03e38bbeab4b3aa8d6dfb9c706f348b5d924a9f9a965a220d49abdcadbaec')
+sha512sums=('e77d87633513c27489bae162576b7c77d3ecbadfaa79c7e5b9686aea8e287455ee4f71af52694d5d1e1f32a364170d1a0adc776f6c9de8998cb0ee1e5d915ae8')
 noextract=("Element_Setup.exe")
 
 

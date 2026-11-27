@@ -4,7 +4,7 @@ _realname=opera
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=140.0.6074.36
+pkgver=141.0.6089.28
 pkgrel=1
 pkgdesc="A fast and free Blink-based web browser"
 url="https://www.opera.com/computer"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}" "app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("Opera_Setup_x64.exe::https://ftp.opera.com/pub/opera/desktop/${pkgver}/win/Opera_${pkgver}_Setup_x64.exe")
-sha512sums=('7d28e22c01fa45f080ed4675e35cdd2eaf816a2e868a4b355e3343e3541de9980e1ab38b49e02af44afc6e1371f1b4971f8912ad44279ec3f8c57a22542ea99a')
+sha512sums=('26f4137e56947e4ac12af5b90029f2ae0ce6d615f266678ca4a2e3bb643b9ba792adb51366e4da0413ca8c55423544456794546616423b071cd948d56153d97e')
 noextract=("Opera_Setup_x64.exe")
 
 _rmmsdll() {

@@ -13,6 +13,10 @@ while ($url) {
 		$srclist[] = "{$addonname}-{$addon->id}.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/{$addon->id}/addon-{$addon->id}-latest.xpi";
 	}
 }
+if (count(array_unique($srclist)) !== count($srclist)) {
+	echo "Found duplicates, probably due to unstable pagination";
+	exit(1);
+}
 
 sort($srclist);
 $pkgbuild = file_get_contents('PKGBUILD');

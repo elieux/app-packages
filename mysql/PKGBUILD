@@ -4,7 +4,7 @@ _realname=mysql
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=26.10.0
+pkgver=26.10.0.1
 pkgrel=1
 pkgdesc="Fast SQL database server, community edition"
 url="https://www.mysql.com/products/community/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}" "app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("mysql-winx64.zip::https://dev.mysql.com/get/Downloads/MySQL-${pkgver%.*}/mysql-${pkgver}-winx64.zip")
-sha512sums=('c449c6074703b5ae0667214e37ab59c3c2112170494a769054b20eba3d48777a737a047715d9aad17bc31161137b04a601d9d30eade0bcf3ff025d945f351373')
+sha512sums=('4e65df668b0c2580d103dca00254d06af2a66afddb97cc7fad24b33fce6f8d9170ad2e4ea4112929d1dff7b18dcc89eae8782ea4d08659b8f3920d6185754889')
 noextract=()
 
 package() {

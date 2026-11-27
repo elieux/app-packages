@@ -4,7 +4,7 @@ _realname=postman
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=12.38.3
+pkgver=12.38.6
 pkgrel=1
 pkgdesc="A platform for building and using APIs"
 url="https://www.postman.com/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("Postman-win64-Setup.exe::https://dl.pstmn.io/download/latest/win64")
-sha512sums=('bd59d820e1335cffc56331996bd520fe77b49141f39fa66b5b3b1aab4a47bfc101e60e0a25589c27a25a29ecfde54b32a56d83e7551fb9ed7b68db1bdde1addd')
+sha512sums=('de9fad13dedc877c27d4b6a556ab17ca685ca3555f8ca94993b4920ec2c09b49362ba280727a800766c173d63d2448fda26050467ed7635b0ea3acdd1fcebf54')
 noextract=("Postman-win64-Setup.exe")
 
 _rmmsdll() {

@@ -19,7 +19,7 @@ source=("messengerfordesktop-full.nupkg::https://github.com/aluxian/Messenger-fo
 sha512sums=('4288e4a24ff6776890eac8b4810f94f11a90ee67a5b16b92c06834731f7ee9b449e66cb736b6063c0e02448183f105d4922b004ab8e779569d28a6729a4b6d52')
 noextract=("messengerfordesktop-full.nupkg")
 
-prepare() {}
+prepare() {
     unzip -q -o "messengerfordesktop-full.nupkg" -d "messengerfordesktop-full"
 }
 

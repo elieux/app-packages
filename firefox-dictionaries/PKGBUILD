@@ -34,7 +34,7 @@ _dirname=firefox
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=2026.11.26
+pkgver=2026.12.03
 pkgrel=1
 pkgdesc="Dictionaries for Firefox"
 url="https://addons.mozilla.org/en-US/firefox/language-tools/"
@@ -106,6 +106,7 @@ source=("afrikaans-spell-checker-5127.xpi::https@subdir://addons.mozilla.org/fir
         "dico-ortografic-oc-gascon-2599348.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/2599348/addon-2599348-latest.xpi"
         "dico-ortografic-oc-lengadocian-2599486.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/2599486/addon-2599486-latest.xpi"
         "dict-ia-2824791.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/2824791/addon-2824791-latest.xpi"
+        "dict-lv_lv-3786.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/3786/addon-3786-latest.xpi"
         "dict-mn-102885.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/102885/addon-102885-latest.xpi"
         "dictionario-de-neolatino-2681232.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/2681232/addon-2681232-latest.xpi"
         "dictionary-german-3077.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/3077/addon-3077-latest.xpi"
@@ -133,7 +134,9 @@ source=("afrikaans-spell-checker-5127.xpi::https@subdir://addons.mozilla.org/fir
         "esperanta-vortaro-3684.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/3684/addon-3684-latest.xpi"
         "european-portuguese-spellcheck-3155.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/3155/addon-3155-latest.xpi"
         "faroese-spell-checker-faroe-is-222500.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/222500/addon-222500-latest.xpi"
+        "farsi-spellchecker-gl-yb-3141282.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/3141282/addon-3141282-latest.xpi"
         "fine-urdu-dictionary-1-0-784694.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/784694/addon-784694-latest.xpi"
+        "finnish-spell-check-3143580.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/3143580/addon-3143580-latest.xpi"
         "finnish-spellchecker-dict-858230.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/858230/addon-858230-latest.xpi"
         "fr-inclusif-897785.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/897785/addon-897785-latest.xpi"
         "fr_fr-current-spell-checker-523122.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/523122/addon-523122-latest.xpi"
@@ -181,7 +184,6 @@ source=("afrikaans-spell-checker-5127.xpi::https@subdir://addons.mozilla.org/fir
         "ladin-val-badia-2902323.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/2902323/addon-2902323-latest.xpi"
         "lao-spellchecking-dictionar-476993.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/476993/addon-476993-latest.xpi"
         "latin-dictionary-5563.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/5563/addon-5563-latest.xpi"
-        "latvieu-valodas-pareizrakstb-3786.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/3786/addon-3786-latest.xpi"
         "lilak-2599241.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/2599241/addon-2599241-latest.xpi"
         "lilak-persian-dictionary-671907.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/671907/addon-671907-latest.xpi"
         "lingala-spell-checker-204312.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/204312/addon-204312-latest.xpi"
@@ -313,7 +315,7 @@ sha512sums=('b236986bf6db395c5a51a6a84e20c22e84d72cb196442fa44fd0716969d42cd6e59
             'd2cdbfbfb6506fc62ffb884eb82b68110e6a81baa95fb2fae7f28d9a563611a93460ff8bb3dc28f393cd9ff50ac5a49f2dcc8a77b7335e5819c4380a6f7834ea'
             '59e2be186350ad206f45b5057e0c3cfc4e936d2d571b05d671d2be85505b5311bf33860a6d881986d796ca60364936cef1379aa1b8cdb0ac93595c6bf672019b'
             'e8eb343883fd9fe7d2bd9bc2b60aba47560b58edf284fd01215e598a4aa08879fba15fcabe66c4e16d6df4cb68cd3f9b91554cbfc3e9c3d50f2a020eb1283ca6'
-            'e84f96ca3b19e0f2cd4ddc992ece60cbe7f4b28aaec71e045b52622106587156b94a0118ffde1ef96cece06ba8ec185852052693470d065b222b968ab7de486b'
+            'e235ab216ecd0b6c68cb727c6ab16b320fdd154043214413aae553d7e8fd8ff600e3a9c9fbdb17ba4926cb4c6b6236a006b670dabc76e09e89336fc7cc05ea93'
             'ebb4f0bdf2d7d6c93ed6d4378abca9934cf334f4463215e52fa41dd2285f14074c2f850c0421d0e1f2517ae19174c5c3dbc96e56d65e4dc24bd7e0ddb4c40cb2'
             'cb122a7320d40fbdc35a773266fd6d93dda003c204efbe2cb3bf58ed8306a3568c9eab12886fca086ddf279043059c1959575f5f5db056097b3908fcca7c6fee'
             '29d1f66129872efda345264326a135315f27a420653b5729360496c81e2b8256bbbb931cfc68e5dead6f55f2b4bfec90b16031b9d0f40bd7573592f0a44bcbdf'
@@ -349,7 +351,7 @@ sha512sums=('b236986bf6db395c5a51a6a84e20c22e84d72cb196442fa44fd0716969d42cd6e59
             'ec5a365c936fc48a9937bb6077cc67a09aa4133d54b4e7256e159b6a8ead06b1182a404edaf39e17721310585725c73fdea4aa6d5234b425e6ad9565af7cefe2'
             'f52fcbe88ee6137e71a09b72167c9f44448ab4069ef0b9c36fe744b46fd0362aa19f09143a9173b376fa2b91b07cfabec3ed1e82dd08c2203a72c8e4eb7c9537'
             'fb808e633ed5c843874e84693a192119b3ee4ab57aa7b1c3107d660b3a7c767a23289029b7f8b490f1954e638fdf5ad02eb1bc7572e20743b1b685135f7b2746'
-            '8b833c68a14afdcf7b942b5197bbf50d4f916df262e0815bdfe133099bcb5d2d952a3428befc4cd88ac2baea30ff088db1e2bc03bc3e71050cce3e53101b9477'
+            '41993263bcf40445cece5c6cb204881b92da416490f1c5e7643e9b96dddf66197e07185a7991aedaf792768da3510d65b5a0a5b1f8430637618af9ac415750f4'
             '692f67c1a6e6fd7aa7f0a043f351078245c53ade5c4ae4de975c02c3173e6d537a87d3191210199f0499855a2a82b68e29e539d4818a324ea7b3231a47a0364a'
             '8edd51fd1a82c2486b2f469c72752e35c2d4b374b66d7e0e487599352d8b777f45dad7c58b726fa045d144ae6edb2af7758e867803478eae52ec117a5d66b6bf'
             '93bbaed5120ed166bbb3370c8d04f6c176ea246127c236bebd2f925b42e65163ac6d929fa191b284faef95141780deda6f51533b8f815bad023cc46b0bbf6eb3'
@@ -363,6 +365,7 @@ sha512sums=('b236986bf6db395c5a51a6a84e20c22e84d72cb196442fa44fd0716969d42cd6e59
             'bff175739bbdec41f6a6b9ed7550dcdf118429e092949cabb57afe0288f68d2baf4d091c62dd91da57f8b72b8f857915d7a17ec8b5e546fdb2d3013cbfe9e92f'
             '1abb4e2a64be09d26a46855d80269b94943d32df4655f401f673eb5295dc35a3f1ed22717fc374c888d657b767ecea9517e7807221415a9b99dca28669a9394f'
             '663d701958bac755a4c596cf8d3f17524881062b6e827cd3ccbc7700c9c5e10c0cd50c74c8930f5b743734bd9e381b3d3938c323122e61c9f8a9e8ff93fee348'
+            'c0661df31a9d076390edb4250c92c22b2242a8914142fe4e378d4a5bc9266914114a3f14b533c725f999d59f529bebe8c2dc79866dbdd515762f4a7de6270cae'
             'd8def4b7920351dca6d627be3d7e0991e98a21b0a403e4b85047b54c8b6be5a2d80ba0b26e0937a6367f33f7a98111b72e9eab32e7e593d618549a636339deb2'
             'c7aa18866cb8cd02257599f6823220f2de8951680117611ca4f4ba7586d773143d0a1232b6c4cd695e9613ccd9780c18dba2d47bc71bc75e08b9ce65074dd55a'
             'a7a2446c20f075db52c2225c66eba795fc1b8f2925fdcaf0fa422bf287551350d4e6c19ad7f97e915eea50f48a989e3372015f0f61df8dbab3ca455479ed4353'
@@ -390,7 +393,9 @@ sha512sums=('b236986bf6db395c5a51a6a84e20c22e84d72cb196442fa44fd0716969d42cd6e59
             '3b9f3543bc73cb9ade47778837b937c2f2c12dd35089bcf891513fbcbb8d1473c0d24ccaf0fe511e5cc50ec3a2278d65f5542a527cfdbc2e3f110685efd14b56'
             '3a8ff91f15e17b879ee6fa2a45fd4ff52efbf3aa50cddc3158b843fd3c56afa1cede0d3ca9b1f06c4d750976e190e2e56f649f4c32c33d48e1a837c98dd23b12'
             'b70133d5f99bb15263588dd95251549196dd2496e07e1fb0e5aeca1737d8da7cd2c1ab0baaeb35f5f1f89a89085bbd5c76b5207df6193740fdfe55b681cdd708'
+            '64a34a58f4aea4149247c45fda85efe38a8d6f74a90f3d000e86cfd8505d065ebdb42e758d6cba13b8166286b76a7899cb21b16d58e6bcbfc1068df17e0b5b81'
             '7fefafc9cbcc2e65e593ace5e8860e01595c6b36d15c9d28777abacd95965650180cd3182f70e3b00083040682b9b34f3546c9f7e2af8bf59d95ea24beea097b'
+            '27f475433b44753ec9d51e906c8fefc72a34662a57e3624ecf66c498193a432bf08070afe92e79707ac05166e4f5590f7b08f016972128fc1fce6d3809436e29'
             '991c14b1208193aefde5a218532041934eaa2ae8bc7b8c4f5de67e1dbf717195153de3b95ed3702b10f05862e21fc5a8eef672489a056d82d034b8430044f67f'
             '35611cd63ee6e163561ef308a0992924836cd42e2f7bed2a7f21c08065b64cef9be8194245d6148d956c8af3479f36ed34c41e0905d94b8403542b409c38a5df'
             '1b507a248142d287d4c539fe4cb291279722b2db7740292deb77d46fef218765df02f5dd19c10d692019cec79ded1147137dcc4982bcf020888ece77749e0d61'
@@ -438,7 +443,6 @@ sha512sums=('b236986bf6db395c5a51a6a84e20c22e84d72cb196442fa44fd0716969d42cd6e59
             'a8b51546047f002e577896b66ca5bb7bfc530b4d23a71eacd45b30392a53f51f51ed2f19dd0ca1c06e1cd23fece2bd480b87d80778ae45a8f1a0b7798d33c1c2'
             'b5072b91a8df3f25314ce3c7ac446c0cc3b1d73ad88931266458b734e09cfeab4c252a88506e741d4a2ec84b2b226813f48ca1bde698efedc0e6e526f9b7394f'
             '5f2269bca980c799f841c3fe05e0e2f00bc6329e835a516fc385b59f80580e0d622396420a75f949ce55392aa5e1e3b998cb0bf0b41951e8d233a793931005f0'
-            'bf4ab5af61d1a85a52addb8bbbc335b3b9b45ad0eb32467351b59a7725b38cc4912c35e3a5a5fb7895e1e9d8dc4b7bb5114c5e1118557aa33b57bddf5ee2ee7f'
             'ee5044f7d3871fb8347fdb480c4fd2c219c39de69624ffde2fe837579c2a17e979f55e61a74f9dd2c4954c8c9bbf3c891863f6a170a69911317db37193148c3b'
             '1b83c3162ef3f03a723eede0b8db01365df2c5f445df5a0494615899beb6c62d5981a1939006fcd3c913964b7f6a28941fc392e79f26a2e410fb7d8730d4d0b5'
             '5fbb702cfcc54de3ef40f84aa9e796299d9454d798e44fdcebdb6175023fa54e5dd42cd0dc0c75c99294191ef75744a95f32cb1b8bd6a2f6cb95796bcd6e3b8b'
@@ -532,8 +536,8 @@ sha512sums=('b236986bf6db395c5a51a6a84e20c22e84d72cb196442fa44fd0716969d42cd6e59
             '5dbeebc650289e5c13bd451c67be570fd22fdde518aec5a1ad25f643d69fff2f14954a2b788fb7b91278a0bba8da0329897250bb7fdc2723160006ba598eef4f'
             'a3122e613b265fc636cba96769170743d08e125352d73b07d7081be0a11ab247e1b2ce28be287561df7ac55a50f5c995b5426b3a95ee5009d26c20c9ee6cd854'
             'c6f4d10d024d3ae039e66a8e93e5ac49227ca800a7136fb827c2ef089a52f38654539839a26f96e85987ece1643ce82266310102f70b868fdde0d46bcb018418'
-            '963480ae3675663649fc00d848f0f50a711b07f13dd83d575fbce0b00f0185ee9f263d51874ead64b5a28d22625d41f9703afe706e0a61e915c6871a798a2cfb'
-            'f25437a67e59ec6e1f1190b56cbde15f04b5a319e1ff597995f4a7fb25afd63c04b5882793e99d0ba6d8ac10ccac51e2b90fe85fb4d8411688acdadee14ab587'
+            'd0d5f0557d5ae77d4a57c6c29b70b733510ac99f753f7ab61000057f1eb90c54efb984a28e3a357e2c3329120660009e1713ef8d2a3cb9f6ed29e172c8195f06'
+            '489ff47ea61a8771396d961e06e606c341576d1f82c0fc1e883c100c4bc86d4ec80124787ed28a685988310f0c3d88040071982a9ad2cca15915780b9e825bab'
             '5ea2ee2a94d5450e01e61e1fe442596b2aa1ee20e5b54aab51bf084bb393c7f0ad6e5eff73543ed99902e22e2df9c7082d101c66b21c14b44e72ee750f7db08b'
             '146f8078c2ab9d190d24957e8abef3e3977f1b22445a3e6d045d8de3d6621864b6acf7e3591f155220651a22f60e81f1e218b3ec941c1b4abd9f2386f4d0d305'
             'e11828d33f2886d09ab2ea5d15c72b89aba2ea6a628cff80edf816e82b76d6530730340df42cd3c6aa4256663b178f3c30f762a5af29eb93867ecd19c05e3fd3'
@@ -619,6 +623,7 @@ noextract=("afrikaans-spell-checker-5127.xpi"
            "dico-ortografic-oc-gascon-2599348.xpi"
            "dico-ortografic-oc-lengadocian-2599486.xpi"
            "dict-ia-2824791.xpi"
+           "dict-lv_lv-3786.xpi"
            "dict-mn-102885.xpi"
            "dictionario-de-neolatino-2681232.xpi"
            "dictionary-german-3077.xpi"
@@ -646,7 +651,9 @@ noextract=("afrikaans-spell-checker-5127.xpi"
            "esperanta-vortaro-3684.xpi"
            "european-portuguese-spellcheck-3155.xpi"
            "faroese-spell-checker-faroe-is-222500.xpi"
+           "farsi-spellchecker-gl-yb-3141282.xpi"
            "fine-urdu-dictionary-1-0-784694.xpi"
+           "finnish-spell-check-3143580.xpi"
            "finnish-spellchecker-dict-858230.xpi"
            "fr-inclusif-897785.xpi"
            "fr_fr-current-spell-checker-523122.xpi"
@@ -694,7 +701,6 @@ noextract=("afrikaans-spell-checker-5127.xpi"
            "ladin-val-badia-2902323.xpi"
            "lao-spellchecking-dictionar-476993.xpi"
            "latin-dictionary-5563.xpi"
-           "latvieu-valodas-pareizrakstb-3786.xpi"
            "lilak-2599241.xpi"
            "lilak-persian-dictionary-671907.xpi"
            "lingala-spell-checker-204312.xpi"

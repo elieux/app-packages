@@ -33,12 +33,12 @@ download_https@subdir() {
 }
 
 _realname=httpd
-_realver=261002
+_realver=261112
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=2.4.69
-pkgrel=2
+pkgver=2.4.71
+pkgrel=1
 pkgdesc="A high performance Unix-based HTTP server"
 url="https://httpd.apache.org/"
 arch=('any')
@@ -49,7 +49,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("httpd-win64-VS18.zip::https@subdir://www.apachelounge.com/download/VS18/binaries/httpd-${pkgver}-${_realver}-win64-VS18.zip")
-sha512sums=('2fad746a77cbb02966543926e6c1c6c433369e3123ed85b3ee7e8ab994ceaebe6b584bb2b766e5f46a396105d34024b659df1da1c6c5da07a9197744bab3faf4')
+sha512sums=('ca0eb9067369d4e4a596a5ed7e31d53bee70f2524b1a671aa70cc0e8e07c838726b4cd6b22249ff3180171b7b8dd011dcf44dfa38ce5005373878635ef8894f9')
 noextract=()
 
 package() {

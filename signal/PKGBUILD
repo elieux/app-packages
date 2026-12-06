@@ -4,7 +4,7 @@ _realname=signal
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=8.36.0
+pkgver=8.37.0
 pkgrel=1
 pkgdesc="Desktop Signal client"
 url="https://www.signal.org/download/windows/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("signal-desktop-win.exe::https://updates.signal.org/desktop/signal-desktop-win-${pkgver}.exe")
-sha512sums=('6fa4aa13e69c8ce92306835f4a317f326853e55560cd17bd67a213a9589ce44c685a6085542ee848a05c49121252d7ac3da9885d59e61dd3773df011aaef8708')
+sha512sums=('378d56e747c969a8d26dc898d441bfd0929be4be774b95398e9b8332d8beb009a8c10fc9121deaa31b00c139ee1803c4c5a6abdb59244809001b509754b8c0fe')
 noextract=("signal-desktop-win.exe")
 
 _rmmsdll() {

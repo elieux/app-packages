@@ -33,7 +33,7 @@ _realname=terraform
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=1.17.2
+pkgver=1.17.3
 pkgrel=1
 pkgdesc="Automate infrastructure on any cloud"
 url="https://developer.hashicorp.com/terraform"
@@ -45,7 +45,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("terraform_windows_amd64.zip::https@subdir://releases.hashicorp.com/terraform/${pkgver}/terraform_${pkgver}_windows_amd64.zip")
-sha512sums=('fb3b8166a9c37d1deec25a9e997b067608ad724fc316ec40c54db594b719f4817846ee1a47f949776db4b0682b8a853c430d1810a78f1d18ccd247acffb48cbd')
+sha512sums=('ffaac8f9128856c1136618754bb203280ab751452c23cd65add6a3498ff1d4177034d9004d859dbe939f173b3a84152e8d093b72b37a857e288150f74e21c315')
 noextract=()
 
 package() {

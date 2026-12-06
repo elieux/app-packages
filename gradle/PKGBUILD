@@ -4,7 +4,7 @@ _realname=gradle
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=9.9.1
+pkgver=9.9.3
 pkgrel=1
 pkgdesc="Powerful build system for the JVM"
 url="https://gradle.org/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("gradle-all.zip::https://services.gradle.org/distributions/gradle-${pkgver}-all.zip")
-sha512sums=('d7785ec8c82d75238ebf49125f2208c3751215ed017c91d3171099e775a0e4b39bf13bc92356803ab6354447442e16649d29e718202064ca74b3b2d0ee6dcf3e')
+sha512sums=('5a6df1ee6cb5ec52d429488f9b02c20106dfb3bbd623f2e9efc8f751e5d5bf329c42cb9fa0d3a4391ec02b6ee9aadbc847094af466a9ce8d5d96fcae47b4abbe')
 noextract=()
 
 package() {

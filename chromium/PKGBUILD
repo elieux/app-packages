@@ -5,7 +5,7 @@ _realver=1727472
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=158.0.8127.89
+pkgver=158.0.8127.108
 pkgrel=1
 pkgdesc="The open-source project behind Google Chrome, an attempt at creating a safer, faster, and more stable browser"
 url="https://www.chromium.org/Home"
@@ -17,7 +17,7 @@ conflicts=("app-x86_64-${_realname}" "app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("chrome.7z::https://github.com/Hibbiki/chromium-win64/releases/download/v${pkgver}-r${_realver}/chrome.7z")
-sha512sums=('f03dbc7bb521b7471f6ad46d92517467bc6d3ce309f8a151a022528cbaae853e200b849ae022c2d84485802dcb21643dfa4dd88621a10439484ac5056028dd82')
+sha512sums=('7b7d7501eb806b051f2418260a8fdce96edb22806b71806a8c4678a14a70a3ff27df500bb53fa7b0f289474ac7bcf3710bcdc499b5c4776cb51f0423ad742a6d')
 noextract=()
 
 package() {

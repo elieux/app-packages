@@ -4,7 +4,7 @@ _realname=vivaldi
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=8.3.4191.47
+pkgver=8.3.4191.52
 pkgrel=1
 pkgdesc="A new browser for our friends"
 url="https://vivaldi.com/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}" "app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("Vivaldi.x64.exe::https://downloads.vivaldi.com/stable/Vivaldi.${pkgver}.x64.exe")
-sha512sums=('e4f18e5f848ba3842f533fd864bddac3c5ec59f86f82089f2f1d36403f05a8c22e597de630b2cdd6640ecaca021f2d1128dbedc4d13535b1ed87b20a39f0db02')
+sha512sums=('938df885b2ae69d77c82d5c5960812a75e4f01eed59d7e838e0780fcceb86984907e52263bd54493042ef977b32c1b7890d3fc783682c0203e12ba9021c515f4')
 noextract=("Vivaldi.x64.exe")
 
 prepare() {

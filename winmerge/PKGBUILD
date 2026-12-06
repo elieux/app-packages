@@ -4,7 +4,7 @@ _realname=winmerge
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=2.16.60
+pkgver=2.16.60.2
 pkgrel=1
 pkgdesc="A differencing and merging tool"
 url="https://winmerge.org/"
@@ -17,8 +17,8 @@ provides=("app-winmerge-plugin-7z")
 options=(!strip)
 source=("WinMerge-Setup.exe::https://github.com/WinMerge/winmerge/releases/download/v${pkgver}/WinMerge-${pkgver}-Setup.exe"
         "winmerge-x64-exe.zip::https://github.com/WinMerge/winmerge/releases/download/v${pkgver}/winmerge-${pkgver}-x64-exe.zip")
-sha512sums=('304c9ae4a8367f21fc6801aa0e03dc90856f4d0159dcfb8a6734cdc858293c57e2b0ac3496a2173b4e092009f943c3dfc7a292e8e32681e646be17890beefb00'
-            'd4845d896e8ab315f2cb1d4409b16832538dc67952f3f5e4c73650686b82ba23093e2219e11c7f914096d00f5166c75f15b164446d2299ae9e2cedf6fc61c3f2')
+sha512sums=('9eb27f6c25f039d654e22bfc94948420917fb701b56e048efc518da598f390f2faa2cbf58ad91e21c8404a903497260dd8652e86fe5418f584f2fa07cad070c5'
+            '054e06a7e33da8ad705b7cd0dea5e0ea6ba40a502f4bbcd20d40348841c4bd3336d3d494807e8e93f5371eebd7bba444caf58b157b559b4d72ff0516acec95b0')
 noextract=("WinMerge-Setup.exe")
 
 prepare() {

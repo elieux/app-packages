@@ -4,7 +4,7 @@ _realname=1password
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=8.12.46.29
+pkgver=8.12.48.25
 pkgrel=1
 pkgdesc="Password manager and secure wallet"
 url="https://1password.com/downloads"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("1PasswordSetup-latest.msi::https://downloads.1password.com/win/1PasswordSetup-latest.msi")
-sha512sums=('c894f41cec1412565f3e031797c0763784cfa0c23cdb2123acfcfa112ba9d9668f4f32628a6aad81dbf8dbc41775d671d74e9073b524d8437b3db2132e792651')
+sha512sums=('dafff46467d1bd26ba5f57fbb1379b6768668a5e6c764017e88c283b69a61278001d39989d1ff5ede000421c507efdb233bdf78fcb276aee27870c860429dcef')
 noextract=("1PasswordSetup-latest.msi")
 
 prepare() {

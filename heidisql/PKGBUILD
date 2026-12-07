@@ -33,7 +33,7 @@ _realname=heidisql
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=12.22
+pkgver=12.23
 pkgrel=1
 pkgdesc="Free relational database graphical client"
 url="https://www.heidisql.com/"
@@ -45,7 +45,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("HeidiSQL_64_Portable.zip::https@subdir://github.com/HeidiSQL/HeidiSQL/releases/download/v${pkgver}/HeidiSQL_${pkgver}_64_Portable.zip")
-sha512sums=('781e934a94c16c4acc5187d55dfe9c5161d0550b4b0c7dc81e7ad737eca1260678337955a14efc370275507224f56ef07b677c2aa634c1a57b7732b8e28b6188')
+sha512sums=('e01152783fd1f6fc0776ccc0e7b7cc8b175b4619af1266c27f2d0c1d593bfa1f11ecebba861ea9c8fa890de2b351c6d7322fa94bd233e7e72d19e746d2864b2a')
 noextract=()
 
 package() {

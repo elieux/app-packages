@@ -4,7 +4,7 @@ _realname=telegram
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=7.5.0
+pkgver=7.5.1
 pkgrel=1
 pkgdesc="Desktop Telegram client"
 url="https://desktop.telegram.org/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}" "app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("td-portable-win-x64.zip::https://github.com/telegramdesktop/tdesktop/releases/download/v${pkgver}/td-portable-win-x64-${pkgver}.zip")
-sha512sums=('c84ac851c61f20e727d00064341c8b9454c12e3e3865a0c9b9e86e8fcfe2214117da1a434241304486e967531918c608147e3edf94ce43bfc8a8a8a61bd603df')
+sha512sums=('c64d63b89189876b345264e6f3ef0703fa8fe6f502bbf5b9be78c6c142d1079b4b423d1b50b959e1dafc46c3610f5fc8d125aa86fca7d3613e4c0043b1173ebc')
 noextract=()
 
 package() {

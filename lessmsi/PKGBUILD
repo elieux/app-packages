@@ -33,7 +33,7 @@ _realname=lessmsi
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=2.12.9
+pkgver=2.12.10
 pkgrel=1
 pkgdesc="A tool to view and extract the contents of a Windows Installer (.msi) file"
 url="https://lessmsi.activescott.com/"
@@ -45,7 +45,7 @@ conflicts=("app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("lessmsi.zip::https@subdir://github.com/activescott/lessmsi/releases/download/v${pkgver}/lessmsi-v${pkgver}.zip")
-sha512sums=('77afa1e144f53a45bc1200791e65733295e90bbcacd69b5de24ec02db8e7cfe8807e384264559ea9eb24f5aa1b41e7a3d051ae23075ffc1c2d27e34c0baa5fe8')
+sha512sums=('176b824e7bcb7f094068e6d25d771822cc881bc4c8531db4572aa9d1a6b8387189402a37a521f44203c1a07be9b75e306ae017ab6ff6e7398cd1437e8531e640')
 noextract=()
 
 package() {

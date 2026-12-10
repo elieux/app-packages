@@ -33,7 +33,7 @@ _realname=paint.net
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=5.2
+pkgver=5.2.1
 pkgrel=1
 pkgdesc="A free image and photo editing software"
 url="https://www.getpaint.net"
@@ -45,7 +45,7 @@ conflicts=("app-x86_64-${_realname}" "app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("paint.net.portable.x64.zip::https@subdir://github.com/paintdotnet/release/releases/download/v${pkgver}/paint.net.${pkgver}.portable.x64.zip")
-sha512sums=('ec3b6fa7ba5a2450e51efbd34ac294c86c7060760f00941c8b5576cb7995b28769ca2ea1e5791106d421db34c92b1097d498b5a050ee71bb8e09b5eef719dffa')
+sha512sums=('166a010b13742721703fd103aefb33daa01fc16d4813ab51cf76788eb71a1f387e9c052a286b11a40284c95851e0ff2b1cbc6f15514fb2225dd4694427c4e6ab')
 noextract=()
 
 _dotnet() {

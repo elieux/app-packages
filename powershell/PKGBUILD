@@ -33,7 +33,7 @@ _realname=powershell
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=7.7.0
+pkgver=7.7.1
 pkgrel=1
 pkgdesc="A cross-platform automation and configuration tool/framework"
 url="https://github.com/PowerShell/PowerShell"
@@ -45,7 +45,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("PowerShell-win-x64.zip::https@subdir://github.com/PowerShell/PowerShell/releases/download/v${pkgver}/PowerShell-${pkgver}-win-x64.zip")
-sha512sums=('5d0677745684309e517376573a8e10a439fac8685f6bab4de8b77f8e890312698d23ab513b2035ab49df9d18321a018649e04dcb52bbebe054512b8fe460e38b')
+sha512sums=('e33dd9e9ca4d32fb76f507bf0da98b0f68c8ace45f6d5f4d17723e46cc08d0c1c4055682e227ce2b659532b63b8b9b8adaa7d6d328f429ee912c9a162c891580')
 noextract=()
 
 _dotnet() {

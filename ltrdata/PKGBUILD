@@ -33,7 +33,7 @@ _realname=ltrdata
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=2026.09.17
+pkgver=2026.12.08
 pkgrel=1
 pkgdesc="Collection of small and useful freeware utilities by Lagerkvist Teknisk Radgivnings"
 url="http://www.ltr-data.se/opencode.html"
@@ -118,30 +118,30 @@ source=(
         "emlextr.zip::http@subdir://static.ltr-data.se/files/net10.0/emlextr.zip"
         "ExtractExeNetStrings.zip::http@subdir://static.ltr-data.se/files/net10.0/ExtractExeNetStrings.zip"
         "GetProductKey.zip::http@subdir://static.ltr-data.se/files/net10.0/GetProductKey.zip"
-        "hexdump.zip::http@subdir://static.ltr-data.se/files/net10.0/hexdump.zip"
+        "hexdump.zip::http@subdir://static.ltr-data.se/files/net11.0/hexdump.zip"
         "hvcmd.zip::http@subdir://static.ltr-data.se/files/net10.0/hvcmd.zip"
         "ImageMBR2GPT.zip::http@subdir://static.ltr-data.se/files/net10.0/ImageMBR2GPT.zip"
         "ipcalc.zip::http@subdir://static.ltr-data.se/files/net10.0/ipcalc.zip"
-        "jsonvalidate.zip::http@subdir://static.ltr-data.se/files/net10.0/jsonvalidate.zip"
+        "jsonvalidate.zip::http@subdir://static.ltr-data.se/files/net11.0/jsonvalidate.zip"
         "luhn.zip::http@subdir://static.ltr-data.se/files/net10.0/luhn.zip"
-        "netcheck.zip::http@subdir://static.ltr-data.se/files/net10.0/netcheck.zip"
+        "netcheck.zip::http@subdir://static.ltr-data.se/files/net11.0/netcheck.zip"
         "NetCompress.zip::http@subdir://static.ltr-data.se/files/net10.0/NetCompress.zip"
         "netexpr.zip::http@subdir://static.ltr-data.se/files/net10.0/netexpr.zip"
-        "peinfo.zip::http@subdir://static.ltr-data.se/files/net10.0/peinfo.zip"
+        "peinfo.zip::http@subdir://static.ltr-data.se/files/net11.0/peinfo.zip"
         "pop3mgr.zip::http@subdir://static.ltr-data.se/files/net10.0/pop3mgr.zip"
         "pop3recv.zip::http@subdir://static.ltr-data.se/files/net10.0/pop3recv.zip"
-        "reged.zip::http@subdir://static.ltr-data.se/files/net10.0/reged.zip"
-        "setpkgver.zip::http@subdir://static.ltr-data.se/files/net10.0/setpkgver.zip"
+        "reged.zip::http@subdir://static.ltr-data.se/files/net11.0/reged.zip"
+        "setpkgver.zip::http@subdir://static.ltr-data.se/files/net11.0/setpkgver.zip"
         "smtpsend.zip::http@subdir://static.ltr-data.se/files/net10.0/smtpsend.zip"
         "splitbystr.zip::http@subdir://static.ltr-data.se/files/net10.0/splitbystr.zip"
         "telnets.zip::http@subdir://static.ltr-data.se/files/net10.0/telnets.zip"
-        "TestAssembly.zip::http@subdir://static.ltr-data.se/files/net10.0/TestAssembly.zip"
+        "TestAssembly.zip::http@subdir://static.ltr-data.se/files/net11.0/TestAssembly.zip"
         "txtcnv.zip::http@subdir://static.ltr-data.se/files/net10.0/txtcnv.zip"
-        "VhdBlockBackup.zip::http@subdir://static.ltr-data.se/files/net10.0/VhdBlockBackup.zip"
+        "VhdBlockBackup.zip::http@subdir://static.ltr-data.se/files/net11.0/VhdBlockBackup.zip"
         "waitps.zip::http@subdir://static.ltr-data.se/files/net10.0/waitps.zip"
         "waitwin.zip::http@subdir://static.ltr-data.se/files/net10.0-windows/waitwin.zip"
-        "xmlvalidate.zip::http@subdir://static.ltr-data.se/files/net10.0/xmlvalidate.zip"
-        "ZipIO.zip::http@subdir://static.ltr-data.se/files/net10.0/ZipIO.zip"
+        "xmlvalidate.zip::http@subdir://static.ltr-data.se/files/net11.0/xmlvalidate.zip"
+        "ZipIO.zip::http@subdir://static.ltr-data.se/files/net11.0/ZipIO.zip"
 
         # Small .NET tools with graphical user interface (Windows only)
         "Dataviewer.zip::http@subdir://static.ltr-data.se/files/net10.0-windows/Dataviewer.zip"
@@ -207,43 +207,43 @@ sha512sums=('0a960f5d1507064ac02ebc478abe665d530b920e0adc0f5db23184e18073031d2e5
             '72e09ac4435ef036a4690fd668ba03fcccbe4daa1c2f5e368c3e17bbe3dd71790968d94b4a575716e73571fb0d594fa01a0898bdf19b5a6de51e84b85be0f456'
             '99ccc9df7a6f847d5f8dc11d0f3d345a4f58f7c6748a5396a5d569f11ad07e44ab57ed010c63dde3d1da896e8ed24cce6ea3fb5ec40395249740a4d9e96f34c1'
             '7f7b0324211635d12fd7d0b6e9fb2aef4af41453f36685020c7d132e64faf1bce05c1a7e15db997045add355b0e65408a9fb2019f1c9cea3221aeb761748407c'
-            'a38f4d43b71f555134676d35729a86cf04b1afa4c86222c052e65aaf9a4fa033b8608df3f87e3b13ea12e54d27be32888de24ee21aed2db4e16bd1a023408b8b'
+            'c15216cea69ef71067e9dd63a262c7475d61d70cd262c9312277081a5dd64a6e55bd2b0099a9ec284a791f96de2c553d4f18b950951d92f6e49dd3068806a715'
             '9754a00d444b11348fdf5303b6f2e81554b7c14adc8cb41e0a7b3bdd145f7705a919a16b259965cdeae639885c29978e52586e63cc41f06fa6e58d53d2d5e4f9'
             'd918f27ff4537fbf31e628759dd75dba0af7f55a1d296efc01bc06d22416e9e01163252bf26f10a3616aa7772c0bb316eb5b97663c773603ba17dabf0f657324'
             '51ab4151869b2d90f4ca0dd82724b93452dfc5332357d79de9359054e8ab890ab03eca32fc8bcbd9bda91c0fd447c66351c8c5882ccff346486fdb6f3b3672a0'
             '8d0387a1738cdaa20277b71478ececb545cd132a637010421623f73ce9d4d12d0f03ad0b938af7d84f642ec21a7b3bda6f248a989e20d2514b27703e80dce9b0'
             '06aac34a9fc9f4126c685448005ca62319d6364747a2b9fdfeaa8639aacc46349a0f74cdcd15ce667cc264c1402e71f3d767b3706df7edb20658d0505f59b124'
             '7a008b3fa90466aa6bf2350393bd9e35f51236f3bcac5b3942a6d31db2848b9a20dc52ef0d07588ab1c7beeb1e646e28f5e901065b42d0b67fffe2e8fd823e04'
-            '4d377308c5965e3730cfb25ad6f422f6492f50b6542d67dc3d00ae41dd84d097e4d839943d99b3452a32a2ea7ff9b617f85e9005b6d22afcd12a7d006dca7a74'
+            'ade416e2eccf71506fda5ceabd09f9260e855e2266dff47966bb665e44dfd296e449aadeca511b918bebf5492276514a526b35fdd0e3bd69e7d66f4e8f56e94d'
             'c487bff26140ee4d323c299691deab94c4a5207b059acf9fdba530974039150e5d4b4828ccf4a99f578dc86c4ce7bd8457fdb9cb3111262bed7ab9b73da3b0ca'
-            '5ba39251640f357e9773477a7f0b4d00c45b71921490e90081bcd495d21d80b3e528fe59c80c5832052be8762ba000f34fe6cd7739bd33d8c27dc7b70d446e28'
-            '20d8dd1519c6e142a2c05833679be0d06baa78c82b53da14ae9b90b1986e549c48b61224e15edbb490cafcdc2fbbf2d017dd4b719ef2dc53c4343752f599eaa0'
+            'c8fa4d077d901b42a6fe92ea0034fe9b031a32613583fe8fbe22980a427876956e304f73d6bce05a572e2d73b2096dce8a4e21f2dd9ab92c08151e77c89acb46'
+            '4e1a1275760af6d3b032f6c539b7c993d74463e7c37e16236af59ca6b023fb1a8f4ab16f6e6bf222aec928dde366a83e7b7b29f493eea0ccc45d57b20c661fe9'
             'f9a2dea291603e987b5a745ecdb54027d82be289a40ae8ed8a19783ec12e86d3ce40878d87d30b363a25ebf7074f6a8154a5bdcf47b79d5c5d273d2627451abf'
             '7ab5db1fa73a3627243ec8d266712066cf44bada3b2a1687aea035f06924eb92aaba355f35610c0e7f90b0ace33e703c8e81cd4958eb276d13e7c1d25f8c1262'
-            '645b38787e5c772b2a9786592f1546acf0ce0baa208fc8e600a330ec9486a51eb6697e32f136cc21dc03e6d34311d1ef10c9dc28297ec69c7693441233ebabd6'
+            '6b07343936a9d389395dd30c040b88185ccb9f2e4e7891a00513970384e321b18fc3ae25feb6de98a656b7f64ff13d21684826f242bb908e181ae6331a2e1640'
             '538ac92a95bb67db1ec8b85cb97bec2206d1e8d58f8043964c0a0b5cb4c17e1810526ec1aa7b1cd06dd7ea1384013ec729c8569f92d17c21bf0577261efa97c3'
-            '5a2744783af1bf8090361b4512645c93314ecdae3479ec81ddfcc73c5dcdac9c1639483eec9f5d1a9d9e4a475e998f6a1375221b58c570d377de991d2681f704'
-            '19c54ed02d587e949efd862c1e2b664914764c87d47bc9367fa769833d2b0eb421a20e806f9337aedfc697b36de7ec06ec274ee34df277087af775ab5a8cc13b'
+            '5c72e40c29582f696693b5802978c838f2c2b43f3e921d81fdda8cdb46b2e5b75e93ed900ba5c5887f1685eb5ae30762ab4388837ba7ad49b84214c9c405e08f'
+            '472e281c8aaa9216b335a5f0f29db48df0db5c5091b88c794c5077983a7d0e01837f0f39fac47e8e88938b043fb501a1c68b3eca45d9721b28d482335e8bdabd'
             '14696897abe061d9de4fc46313624a0d529d8bccb910c0439e1e409af8d5765bca20da8f2dca43fb61b5704e30e7f04d0d8c5bc6f5bde4f946053c9046ac5e6a'
-            '82d8047f024afabe9eb24b8441720dbf490466b8153405e397cc7440d8999612906dcf1c7c7e3eb89c8337d5f08216b0346e0c66d4b1f47158f5a12b0b57bf33'
+            'a1b137b35dfb76caa8b6f50487cd1505dde6909ff8bff9574a058816d15846274706fc16e33ef98f7d5c0f8d4fb99d7b6b92b88df38d10274d99e49296add7d5'
             'c62563eb423a5e96276dd9ad63c988bdde33d212703d0be12df58c10da3f7f115d6d788100463dd079847b6f4e277a128775350ce84ed2eb0f3bd2fc58ae941a'
             '4747e09c26a9a79327cf34f851c90db5687155d2b5b629f2388c9e4ac47f28fe3bceb8300e75ef7618ad033441ecc7c555f2c743ae2151d0c25e3c30eeffa84a'
-            '03972cefc235a32ae05af59249a279b0af107389da7174ef01afb634135e449df30e4cf9a69d6fe8e9f4e28bb8947430ff737b1b4bde976f4ea0e88a28a57b71'
-            'f0d80ff4cacd740bed32e936bed2ea8a8e9d9df5f0a80d757d0ef23175b23e7458ae26bdc99207478fc57ac1ee52c0c275981e0d556bd20202cee10c25f00181'
+            '6a28283102c2a6cdc4e5b791db5fec12e407e68ff1843b3d6d8e49607e734dfcebfcf94d9ee9ef5d74f12a50a1a5ee4930e98af4f8a0f95056362bd246b49ab4'
+            '71f5afbb194e752e5da0c8d6cdecf11a840c0e17f660216495044810faf1748a882596d71206fff8c8efa5d3561d74ee9b69b5796ad0a996e05fa30defc8a985'
             '15ca3b495d8facf1b506b26229d58388c72214978482f9f980230c37c3e0eaf84a935cbc8a420f527c7e8359f9e91e136cfb674ee2e7d6ccc8fcbaed1de04916'
-            'dfbf17a79ffec32c166d3075f1ec2bab6e7da7aa261e48a90ec69d51c671c63a545199fa0fae46e2162a462aab0141f4a8c223128e6bbf357df85dfe7c51e26c'
+            'f4839db203b11724ab8a53af8e3bbc7059c972ccb6da5c4e1c9f52bcc94a193222b5362cad871e3dfa34e0f3632b67e3f869517f91c1bbc47350c5754ac1913e'
             'b548da4c2a65c45e2d284e461aca841ab7bbfddd1e6d71cd99889b8321422c6c6b9d0571d713d9841b94e2eae4d60461326b14f6e9b01b32ba2c76a58b5d2c7e'
-            'accd559355bdc49118458ead576c1115d0bc5d8eadd6f96ea3c138cfad199403fb755eafb8e25c01ca031eeec84105b649491d69b3dde0263ba0fda845f8feb2'
-            'f4c0ae44af967075f3e60a9524d887f11726fe4874ab46950be69e2078af7873172d5fbb4fc8a7d357799473690a0bb29d32175557f44a8eef77d6950f5b1465'
-            '01d6ce5df2fa986eab24e17b1b40b4025973e7ec787b07f1a48601fc4d0bd6236d0e41d158b00032918a78ae4fd2882465a54b6d0e9268d1be4db97fd2ab5c71'
+            '481427aa75b7e735bc7537e28a3c8fb74079b453fa94e6c0e50ed2f1f66f40abf25533527fefee4bbac2131187b370ade88733ae57bfbff16145ff6f18e07175'
+            '7714a5baadb857cdeb13b1c8e8eb34cfe81096182f568760c9ab9a8cc260a423518f6efad35eb1dceed70c5ceb7af63dbbd163df62cccbedd78476d79ec335f2'
+            '3a331ff5ff5dbd21a04c642c45cf3a1c0c5a4f6f26e7267f1e09483521f8028460375b98a1f74471b430ad769144b1d3316c7e24f2613452d0b2ff79608bd0b2'
             '8d6215b1ebe0fc072ebc0287e248ebd1679b630f33011930ee2ba517197083b35b54844b162d215a2f259cc4eac00c0e361d147517a9ba778f9a1c6197de14d4'
             '744ce7fa001f94d8eca730c7c6bc2ea39ff26027f245e17cd9de5bc0578af9069a50d4916b3c073c579dbb28763aec5baa288c5857ae007d714d2d22edaec36b'
-            'a152e1be939e050d7ccc94c3f43818f1118f2a7c9b5b6af11eb8fdc08809805ef9faa45e10b505b99f8683119de21c2354c221a84cfcb949f4a6dd5085eed560'
-            'b469c9174a296926bc06587a90232914eccb0703e083ff0754008b93e850cc1ec5012413ebb15eb6c6949d5f74c11fa057cb4c1827436ca31f47ab80b0848490'
-            'a74d6884394a0629221d9184b4ea879b274615e3ed7a27c1f94394280819ca4fcadc4e79950b3f7b4e134f4f5d4e24bd88a5ae2ff37637567468d29c6c9f23cb'
-            'db0b24a439359c262eb86de4136c0bfd1428753d2111f010d313b1b9b41d535a1f0a64bc7b03ba8522a7e9eb669d5fb4e1a6fcf5aed40947666a739ac028f087'
-            'b6b1b61ebec1ff203461d9294219fe806c9180974e47166d93dac8e5fe6414c457fe141568843f4eefdb42aaa89211a25249b14f7162a966b4995c642c2184c4'
-            '68374bb62e46e4de2b9e10fd97a446804055c15acb3074043d03b465e4c414bea7f9a6a89454b0f070e181472493b23c5bbf195e82885d838b4d4ec3a6b43e7b'
+            'a7278757f88392efe88e5bfcf6f585ae1b35eeb112a251dbdb33ab0697d8fff3317fd7462d59eb3acf28c2b4823bd8e6e88fe2a920bd805f380f97e487a236dd'
+            'ae7d4e8dfe467f37b4e51ff591128bcf8bc9f777718ac6e9a97f756424a77727142b3eec931bd493d1fbc0ab5b770e4fd44d4adb99941e0d79cb5bacb190ce19'
+            'dd689ab623ec73f05f9afeae9e3618e08c5f551b5caf76a5b59fe78ef879dfccabbe7920b61a2b0bb25b4c1c3a5ec80abba9fcca44488ffaecec445ff069de54'
+            '5b2aad66ee8400e50795d7707d3abce79e741ac3082b1452b0e4f9c465c2f7a1ea84a5ccf5ca01892d828786b029ca3a0fc067c51958064c22a0581d67fe6f79'
+            'a15d04ee6c066c42d34303f25537470cdd4905da9fbcfec055fdef0a788c5817d14c8f97cf7a11e9262e7f28c76587c047bae12c74a522148aaac986f8f38d2e'
+            '7f4e82df23c226bd49fdb5b6f8411ac47e4634f8e66be98d1b15f26a48c9eb95c46dcfdb0028f55dc6c19aba706a8c1c465636dd3fc6f1734e6e42bc5d378830'
             '2f7c7011871898829ad1392a85c537ee6dfb2ea8f2eaa0619db1be4fbd0cf4c7239762d6d3c34772311e2e3440246fc6e6fe6116e92a358b340598eb05e0bdde')
 noextract=("imdiskinst.exe"
            "zerodrv.exe")

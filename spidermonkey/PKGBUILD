@@ -33,7 +33,7 @@ _realname=spidermonkey
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=161.0.1
+pkgver=162.0
 pkgrel=1
 pkgdesc="An interactive JavaScript shell from the SpiderMonkey distribution"
 url="https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/Introduction_to_the_JavaScript_shell"
@@ -45,7 +45,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("jsshell-win64.zip::https@subdir://ftp.mozilla.org/pub/firefox/releases/${pkgver}/jsshell/jsshell-win64.zip")
-sha512sums=('b3c12f97614030f9075b1139fe2eac7821ac971f56e2192e19c587110f341c726e1b4cc3b14869da7be812809711dacebf18db4f2e87f3fba8c730187482d7e7')
+sha512sums=('7ebeecb46b5f11d2d107f18d9a115a9634c0540c1e1753e7bd9bb6dddca83d377a00ef9d6cea3ecfd91a5a3941ca236544a50d5b6ca32c495423786728b44812')
 noextract=()
 
 _rmmsdll() {

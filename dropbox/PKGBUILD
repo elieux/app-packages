@@ -4,7 +4,7 @@ _realname=dropbox
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=281.4.5455
+pkgver=282.4.9012
 pkgrel=1
 pkgdesc="The Dropbox synchronization tool"
 url="https://www.dropbox.com/"
@@ -17,7 +17,7 @@ provides=()
 options=(!strip)
 install="dropbox.install"
 source=("DropboxOfflineInstaller.exe::https://www.dropbox.com/download?full=1&plat=win")
-sha512sums=('2c1cfd53aa96ea3d82d7990a7909682dbf64e722f5d508ad8a3f46099cee6c2d8531260657a32af2ead1aad14bbe0c6504b303283f57b15c9cdeeb1275e4d21e')
+sha512sums=('ce3b5df4691471d56ca18b6130150d712b4d554099f8ea564957ce94624e13d577425701b040039fa303ea4e117075c90b04e1a2829c84e66910d132d2e2f97f')
 noextract=("DropboxOfflineInstaller.exe")
 
 _rmmsdll() {

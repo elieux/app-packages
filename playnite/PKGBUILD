@@ -33,7 +33,7 @@ _realname=playnite
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=10.66
+pkgver=10.67
 pkgrel=1
 pkgdesc="Video game library manager"
 url="https://playnite.link/"
@@ -45,7 +45,7 @@ conflicts=("app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("Playnite.7z::https@subdir://github.com/JosefNemec/Playnite/releases/download/${pkgver}/${pkgver}.7z")
-sha512sums=('9b154ce1ce6f74de1885248ec2954ba19b5b3d26213b3fe9992ff6cfa9908d99a8b730f75ab874ebfbcfe7ad662f91944ee0e8876304710b57dee3b78329e086')
+sha512sums=('fb9323b3794de11798dbaa4fd96ef759f736201efaed2eab19f01db6eb63fd3d5a4afad95ea4c22606a3f420ac9e8daf79da1feff75af2605ebcf0796cf18084')
 noextract=()
 
 _rmmsdll() {

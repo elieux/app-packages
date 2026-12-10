@@ -4,7 +4,7 @@ _realname=composer
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=2.11.3
+pkgver=2.11.4
 pkgrel=1
 pkgdesc="A dependency manager for PHP"
 url="https://getcomposer.org/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("composer.phar::https://github.com/composer/composer/releases/download/${pkgver}/composer.phar")
-sha512sums=('35974b694dc3fad716bd0ffaf00e2b567bcf9595ce9944d845cbd02f408d683ac3d07ff56278aa13858b2f14296eae568154257c8a986905bb182ba2837acdef')
+sha512sums=('e2f2a0dcb76b193498050923726a382166e96ba3c3524266b1d62b59d7cc5957ef2f95f3c0ff108047ec2dcb6aedbc5f81a6d45de0d2b2255003be1c3e8e2db6')
 noextract=("composer.phar")
 
 package() {

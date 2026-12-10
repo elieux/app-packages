@@ -4,7 +4,7 @@ _realname=nexus-mod-manager
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=0.93.16
+pkgver=0.93.17
 pkgrel=1
 pkgdesc="Game modifications manager originally from Nexus Mods"
 url="https://www.nexusmods.com/site/mods/4"
@@ -16,7 +16,7 @@ conflicts=("app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("NMM.exe::https://github.com/Nexus-Mods/Nexus-Mod-Manager/releases/download/${pkgver}/NMM-${pkgver}.exe")
-sha512sums=('0c77e71d843a8cc8c28c2284c7403a0d6eecfb8acfc3bc98901be0e8c0944347c8b65d4a0e666c6ab727da55c72e45f728ec5f0e8006ef4813c28ec9f9b8440d')
+sha512sums=('1ddf8f077eca58a6f4c71d18f16e4d8df8f3f70adc61416047f1a8913e1d10a04f741bb3f6704cd0267429afaca4d4f9e12e7071ccadc79c024e2568ab3aa752')
 noextract=("NMM.exe")
 
 prepare() {

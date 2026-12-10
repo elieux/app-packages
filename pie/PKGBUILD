@@ -4,7 +4,7 @@ _realname=pie
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=1.6.1
+pkgver=1.6.3
 pkgrel=1
 pkgdesc="The PHP Installer for Extensions"
 url="https://php.github.io/pie/"
@@ -17,8 +17,8 @@ provides=()
 options=(!strip)
 source=("pie-Windows-X64.exe::https://github.com/php/pie/releases/download/${pkgver}/pie-Windows-X64.exe"
         "pie.phar::https://github.com/php/pie/releases/download/${pkgver}/pie.phar")
-sha512sums=('896de9eeff8b341e46cdd727afe9bd96bdbace9799d7b3afa564e53a620e667534878702979d0c787063567158c4894ec88d6c7c0765c478582c714f9ddccd3a'
-            '4e17c6ae7c7fda9a580b485a34c9eedc4f2e899abeabd57f2fd2c2facb1dda9ee208b112c5e06a9777370cc59a9d2fa9b292fbee58fb9c81ac2f2feeb3ead0e0')
+sha512sums=('fda48958a74a3fa7341e7a9bb6f3652ca971cd533acc059ed1465fa968d8471dd5c563e3d17ba435348cc96745b2f9384c6b6f585cdec52aa22484c21807e00b'
+            'c26b0ce4cbf963b4c8890c3cebb13090022d27ec7190aafe52e50b8c6848952db30e8e3147a5bace2ba9cdadf7fa95733ead03e2e11a01b475aff5f99aa3708c')
 noextract=("pie-Windows-X64.exe"
            "pie.phar")
 

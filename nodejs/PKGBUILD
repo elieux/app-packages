@@ -4,7 +4,7 @@ _realname=nodejs
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=26.14.0
+pkgver=26.15.0
 pkgrel=1
 pkgdesc="Evented I/O for V8 javascript"
 url="https://nodejs.org/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("node-win-x64.zip::https://nodejs.org/dist/v${pkgver}/node-v${pkgver}-win-x64.zip")
-sha512sums=('d9f5aa78059adcc1555d3547dd596f23df62956cfa8b69b7818326e8c713c510b13ab5c8d967b5a71f7cf573e6a62cd197e1c0d09b632e7f7cf6dec4ca9338ab')
+sha512sums=('2790dc46f4486d45492574293f90db91dca43a8057d0e0cb98d5af0e81d3cde8bcbf8c8005facdbc55de792e9094f5acdb8a0ed638e04b35038b2739818ecf83')
 noextract=()
 
 package() {

@@ -4,7 +4,7 @@ _realname=nginx
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=1.31.10
+pkgver=1.31.11
 pkgrel=1
 pkgdesc="Lightweight HTTP server and IMAP/POP3 proxy server"
 url="https://nginx.org/"
@@ -16,7 +16,7 @@ conflicts=("app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("nginx.zip::https://nginx.org/download/nginx-${pkgver}.zip")
-sha512sums=('f893a660984daaff149814080375768e72c32cedb8d42c51f2005533ea044a5c269e48ee956ba59f22e2928be177d251eec543c1ed427c9936bad06a05f2037e')
+sha512sums=('d7b01e7aa0fe3192a43d708a51e9ba7b092956bfb7c7dfe6b61910b3679ae01c71f08096bf6ef3dea47ddf0d3fcf40af2ae52647b13ea30e25da2155acf11db7')
 noextract=()
 
 package() {

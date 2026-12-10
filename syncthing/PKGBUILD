@@ -4,7 +4,7 @@ _realname=syncthing
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=2.1.7
+pkgver=2.2.0
 pkgrel=1
 pkgdesc="Continuous file synchronization"
 url="https://syncthing.net/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("syncthing-windows-amd64.zip::https://github.com/syncthing/syncthing/releases/download/v${pkgver}/syncthing-windows-amd64-v${pkgver}.zip")
-sha512sums=('04f7692be7c1ed888e43c981e81739447ff1accc54e4478d9f6fdc26e46e691e731ba0921239a4a33c47498fd4f81780eef04438eb1066d938c4b277f6ffc2d4')
+sha512sums=('bfa5854253e973feedf362f9a2ec254febbe524fe9ecb86b3c9953fb09018fd21d605adfad049dcdf158f181ea66aa0b257fbdf7cfb7a60436d0b7792c958132')
 noextract=()
 
 package() {

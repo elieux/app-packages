@@ -33,7 +33,7 @@ _realname=vscode
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=1.149.0
+pkgver=1.150.0
 pkgrel=1
 pkgdesc="Editor for building and debugging modern web and cloud applications"
 url="https://code.visualstudio.com/"
@@ -46,7 +46,7 @@ provides=()
 options=(!strip)
 install="vscode.install"
 source=("VSCode-win32-x64.zip::https@subdir://code.visualstudio.com/sha/download?build=stable&os=win32-x64-archive")
-sha512sums=('d7bab1ad54b05ef03549dc5e0cb0cbff635dcbf907324316a59278a53c878d782c74a346b2a96e04f871ca92eee8879d8a9fe9ddafba1396dcfcde906b9e6aff')
+sha512sums=('f0d70af00931e855fb7a848bb855eaac7000b89f6ab737b0efa8cdf92391bfd5b654d5cc587d9fa07a0e9a75b4009262b19cbbf94e8a47800e828843c317dc63')
 noextract=()
 
 _rmmsdll() {

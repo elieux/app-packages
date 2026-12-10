@@ -5,7 +5,7 @@ _dirname=docker
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=0.9.13
+pkgver=0.9.14
 pkgrel=1
 pkgdesc="Program to keep Docker login credentials safe by storing using the Windows Credential Manager"
 url="https://github.com/docker/docker-credential-helpers"
@@ -17,7 +17,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("docker-credential-wincred.windows-amd64.exe::https://github.com/docker/docker-credential-helpers/releases/download/v${pkgver}/docker-credential-wincred-v${pkgver}.windows-amd64.exe")
-sha512sums=('2adc60b4988553a4303a6690e258b0a3fc580480b49452f41a6b3b0c3f92ea4efd329d7f63fef2909367aee2b70e2caaf26c4993738a898efe6456032efc43cd')
+sha512sums=('edab8c6f995f1590fb988156c0c78068fa686d4485762e1a520ff6bca3f5053c8e8f0ffa568ee148715ca44a47a3098449e2345617e980bbc27e001b723a2238')
 noextract=("docker-credential-wincred.windows-amd64.exe")
 
 package() {

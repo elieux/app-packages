@@ -4,7 +4,7 @@ _realname=traystatus
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=5.2.1
+pkgver=5.3
 pkgrel=1
 pkgdesc="Show status of Caps Lock, Num Lock, Scroll Lock, and more in system tray"
 url="https://www.traystatus.com/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}" "app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("TrayStatus-x64.zip::https://binaryfortressdownloads.com/Download/BFSFiles/114/TrayStatus-${pkgver}-x64.zip")
-sha512sums=('eca8ea2b6861addd8b95608d51019f9ebf7000d111895d638628889b0cb22136b42102b14fb9c9cd08307686ad55cb28fbc8bee8c6bd6c8e88dc37354ae340f9')
+sha512sums=('9f2031447db303f91ccd8ae60b2e7ecbf77109acc6d88b30350d9c976384e18e71eb55225aafcde3733bae0648fea14c8c1575aa7326b83f7a3f67c0397099a5')
 noextract=()
 
 package() {

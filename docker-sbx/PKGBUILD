@@ -4,7 +4,7 @@ _realname=docker-sbx
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=0.55.0
+pkgver=0.56.0
 pkgrel=1
 pkgdesc="Run AI coding agents in isolated environments"
 url="https://docs.docker.com/ai/sandboxes/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("DockerSandboxes.msi::https://github.com/docker/sbx-releases/releases/download/v${pkgver}/DockerSandboxes.msi")
-sha512sums=('84a422b06aa8584b40f99de09190f72f9c7afd127cc9c14343b3678b940373c8fbbc9ce03cdac818d34d0d74cd7867cc73b517fbcec2376c170b843da5bf533a')
+sha512sums=('1ead664160d8383545f80d9cdf6004d0535326c350517c8a706780d21550db20ff83c53561df3232c383dc8d276cfdd565a5b2dd0b34b1427d5c8bc6b71532e0')
 noextract=("DockerSandboxes.msi")
 
 prepare() {

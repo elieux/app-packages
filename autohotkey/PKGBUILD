@@ -33,7 +33,7 @@ _realname=autohotkey
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=2.0.33
+pkgver=2.0.34
 pkgrel=1
 pkgdesc="Macro-creation and automation-oriented scripting utility for Windows"
 url="https://www.autohotkey.com/"
@@ -45,7 +45,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("AutoHotkey.zip::https@subdir://github.com/AutoHotkey/AutoHotkey/releases/download/v${pkgver}/AutoHotkey_${pkgver}.zip")
-sha512sums=('c114969887da83b9e61fecda699c00bb21b383afafd1b91bc1c99ad5368f09a8f4da5a15a3f804b92b60cfabff7c130cda5368b28842c984edd477580c63ab41')
+sha512sums=('d5adefe8231d77e5fe0e74e39b621074bad9ebe7b9e7adb007d14637ea9a0508d0c1520761e24f12289fc3e8f3da01f37618628ce3de796fa37a7460d641adea')
 noextract=()
 
 package() {

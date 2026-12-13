@@ -33,7 +33,7 @@ _realname=google-cloud-cli
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=593.0.0
+pkgver=595.0.0
 pkgrel=1
 pkgdesc="A set of command-line tools for the Google Cloud Platform"
 url="https://cloud.google.com/cli/"
@@ -45,7 +45,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("google-cloud-cli-windows-x86_64.zip::https://storage.googleapis.com/cloud-sdk-release/google-cloud-cli-${pkgver}-windows-x86_64.zip")
-sha512sums=('7b34cb963eb944eb6fbcd818a7b23f6ed092752651f56d6be6b885b662554d4e67c57a5316ffcec66d826b8c3fa893275bd0ceba17915e28593b4260b4a28b8d')
+sha512sums=('6f6988be046c5b41a84c1c53b135459b378beb6929fe081a72cf62a6d04f077eaefbfd8b0912427e88d2edcbc98b6aa11a27a43f6e93d589e788567d3f2235a1')
 noextract=()
 
 package() {

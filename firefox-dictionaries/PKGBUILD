@@ -34,7 +34,7 @@ _dirname=firefox
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=2026.12.03
+pkgver=2026.12.07
 pkgrel=1
 pkgdesc="Dictionaries for Firefox"
 url="https://addons.mozilla.org/en-US/firefox/language-tools/"
@@ -215,7 +215,6 @@ source=("afrikaans-spell-checker-5127.xpi::https@subdir://addons.mozilla.org/fir
         "ossetic-spellchecking-2824594.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/2824594/addon-2824594-latest.xpi"
         "oxford-english-spellchecker-2800453.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/2800453/addon-2800453-latest.xpi"
         "pak-urdu-dictionary-784474.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/784474/addon-784474-latest.xpi"
-        "pl-en-spellchecker-2960460.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/2960460/addon-2960460-latest.xpi"
         "pl-spellchecker-2971458.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/2971458/addon-2971458-latest.xpi"
         "plattdtsch-wrbook-2756975.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/2756975/addon-2756975-latest.xpi"
         "polish-spellchecker-dictionary-3052.xpi::https@subdir://addons.mozilla.org/firefox/downloads/latest/3052/addon-3052-latest.xpi"
@@ -473,7 +472,6 @@ sha512sums=('b236986bf6db395c5a51a6a84e20c22e84d72cb196442fa44fd0716969d42cd6e59
             '63487bdc2081027f7c825a5115ae55f149904e89d172be6187ad59c57e61a739ac5e7f3023fc097a2271379c7e542d610874766d5b664a19a85c3fc81b544557'
             '816676f3813c6e55d4ac09db4bbda1a211c5dd5cb01c5eabdb5c1be716edef4c6d243e649552e88354028c38755cf9c38b2fc84af06456e202854e10e80fdfca'
             '5e642384e6b28b36733d6d5f75c4b131b30305079cc7966d0f7c72515c190fad97741a6eaef828546bbf891e716b79db261c21322c68de8d5468d77540430b01'
-            '90410dceca8ef318078ab70458648b16bc0682ecdb97e6ae9d3684d835874aa456ff39d31aa39839db927ba31cd6779626329dbf21563133e0f2541600fcd5ee'
             'badbddb7d33dc125ce1ed67395da1d2d7910b19518ff4269290d863834797783003ef49660062341e2f4fa04565990f9b832937338fbf8ac37dce1177c0918ce'
             '6ff387942fc20fc957168b91c9a213aee066d60dc857cc1bef8f3ec484b6fb38fd5e669937f998215e663ad129c2797791eabce3e580f7918acbf09dbd17d50d'
             'c35e17fc18ee0d76ec3651118e0b105c87d32c082301f6a6a634568d8a03a206a43cb3c0feaeafea739e5a3fce9855f37e2043a55bb048d5dde51f4784a1ebb8'
@@ -536,8 +534,8 @@ sha512sums=('b236986bf6db395c5a51a6a84e20c22e84d72cb196442fa44fd0716969d42cd6e59
             '5dbeebc650289e5c13bd451c67be570fd22fdde518aec5a1ad25f643d69fff2f14954a2b788fb7b91278a0bba8da0329897250bb7fdc2723160006ba598eef4f'
             'a3122e613b265fc636cba96769170743d08e125352d73b07d7081be0a11ab247e1b2ce28be287561df7ac55a50f5c995b5426b3a95ee5009d26c20c9ee6cd854'
             'c6f4d10d024d3ae039e66a8e93e5ac49227ca800a7136fb827c2ef089a52f38654539839a26f96e85987ece1643ce82266310102f70b868fdde0d46bcb018418'
-            'd0d5f0557d5ae77d4a57c6c29b70b733510ac99f753f7ab61000057f1eb90c54efb984a28e3a357e2c3329120660009e1713ef8d2a3cb9f6ed29e172c8195f06'
-            '489ff47ea61a8771396d961e06e606c341576d1f82c0fc1e883c100c4bc86d4ec80124787ed28a685988310f0c3d88040071982a9ad2cca15915780b9e825bab'
+            '34b206a803fbd6703e8a8e663de9e30ba2813c53ac73095fa8fec01b0a78f7f723c05c1dc9f2eea5d6a34b67f666f74ae1454cf7c7a598828f6999fca2ae759c'
+            '038ed7995f469cbec390be04dce60c5a8e886ba28365d62b527f93762763eb1227806acab2c77a1b646933b5708100609056f47a45701c36683bfb2a7c3100f1'
             '5ea2ee2a94d5450e01e61e1fe442596b2aa1ee20e5b54aab51bf084bb393c7f0ad6e5eff73543ed99902e22e2df9c7082d101c66b21c14b44e72ee750f7db08b'
             '146f8078c2ab9d190d24957e8abef3e3977f1b22445a3e6d045d8de3d6621864b6acf7e3591f155220651a22f60e81f1e218b3ec941c1b4abd9f2386f4d0d305'
             'e11828d33f2886d09ab2ea5d15c72b89aba2ea6a628cff80edf816e82b76d6530730340df42cd3c6aa4256663b178f3c30f762a5af29eb93867ecd19c05e3fd3'
@@ -731,7 +729,6 @@ noextract=("afrikaans-spell-checker-5127.xpi"
            "ossetic-spellchecking-2824594.xpi"
            "oxford-english-spellchecker-2800453.xpi"
            "pak-urdu-dictionary-784474.xpi"
-           "pl-en-spellchecker-2960460.xpi"
            "pl-spellchecker-2971458.xpi"
            "plattdtsch-wrbook-2756975.xpi"
            "polish-spellchecker-dictionary-3052.xpi"

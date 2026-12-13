@@ -4,7 +4,7 @@ _realname=aws-cli
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=2.43.5
+pkgver=2.43.7
 pkgrel=1
 pkgdesc="Universal Command Line Interface for Amazon Web Services"
 url="https://aws.amazon.com/cli/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}")
 provides=()
 options=(!strip)
 source=("AWSCLIV2.msi::https://awscli.amazonaws.com/AWSCLIV2-${pkgver}.msi")
-sha512sums=('b2c1c626234e3de3eb795556b5fd883881162e3ec0b126dc0de883dc2d4fe59b0b15b176f4999492436cbb545b9c443f7e69f5e46d33e3df4fe2f059520cb8cb')
+sha512sums=('a67f9d81d7d852388e292616515ae2723452ca2e0b6f54a0eaa8863aeac8ce91a5ec9c5ddba112e0b546decf9cc59073e07f35eb17c38b6038834784e6526f1c')
 noextract=("AWSCLIV2.msi")
 
 _rmmsdll() {

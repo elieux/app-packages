@@ -33,7 +33,7 @@ _realname=davmail
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=7.1.0.4498
+pkgver=7.2.0.4610
 pkgrel=1
 pkgdesc="A gateway allowing usage of any mail/calendar client with an Exchange server"
 url="http://davmail.sourceforge.net/"
@@ -45,7 +45,7 @@ conflicts=("app-x86_64-${_realname}" "app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("davmail-windows-standalone.zip::https@subdir://downloads.sourceforge.net/davmail/davmail/${pkgver%.*}/davmail-$(echo "${pkgver}" | sed -r 's/([0-9]+)[.]([0-9]+)[.]([0-9]+)[.]([0-9]+)/\1.\2.\3-\4/')-windows-standalone.zip")
-sha512sums=('26b624e16588083a89023f60946651f0672a050cb8e58e3688883ac38124416e028472940683829bae8a5c419d89b10b2828a2b57d5b7ca72b93a7f5a8d5bfa5')
+sha512sums=('febc6b7a331eba601e4fe7ddef58f69ad2182498b152a895bb449deadb687cacfcdeab77aa55990fcf0d91d9176280d0e8caa688623974f11e9ad1ed9b6dd297')
 noextract=()
 
 package() {

@@ -33,7 +33,7 @@ _realname=teamviewer
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=15.84.7
+pkgver=15.84.8
 pkgrel=1
 pkgdesc="All-in-one software for remote support and online meetings"
 url="https://www.teamviewer.com/"
@@ -45,7 +45,7 @@ conflicts=("app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("TeamViewerPortable.zip::https@subdir://download.teamviewer.com/download/TeamViewerPortable.zip")
-sha512sums=('64039b54dde5b64d68aa7c1d3998bcd183e62cbd205267dbef571fcdf7433e3431836f7b2785be1cce1701368c102ef92c6f1817d7395bc9c2806a8969c0b1fd')
+sha512sums=('cce50ccaa56946e6acf12db352e6dd8f894465a217e9cec4d8c94045bd4e19f7ebcf31a483b487447ce1ba9deb5e2c9f25c3faee89951388e0d62d99b9940fcc')
 noextract=()
 
 pkgver() {

@@ -1,11 +1,11 @@
 # Maintainer: David Macek <david.macek.0@gmail.com>
 
 _realname=chromium
-_realver=1727472
+_realver=1739869
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=158.0.8127.108
+pkgver=159.0.8154.59
 pkgrel=1
 pkgdesc="The open-source project behind Google Chrome, an attempt at creating a safer, faster, and more stable browser"
 url="https://www.chromium.org/Home"
@@ -17,7 +17,7 @@ conflicts=("app-x86_64-${_realname}" "app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("chrome.7z::https://github.com/Hibbiki/chromium-win64/releases/download/v${pkgver}-r${_realver}/chrome.7z")
-sha512sums=('7b7d7501eb806b051f2418260a8fdce96edb22806b71806a8c4678a14a70a3ff27df500bb53fa7b0f289474ac7bcf3710bcdc499b5c4776cb51f0423ad742a6d')
+sha512sums=('69f64751dacc6765364b16ac93ec67d995c833cfb8f8c94efdbc21e03bb707790aac2b0b8a59d6eb95ba4536dadccca51e3fe29a8e422e14935c63495c2012e0')
 noextract=()
 
 package() {

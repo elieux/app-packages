@@ -4,7 +4,7 @@ _realname=rhino
 pkgbase="app-${_realname}"
 pkgname=("app-${_realname}")
 epoch=2
-pkgver=1.9.2
+pkgver=1.9.3
 pkgrel=1
 pkgdesc="Open-source implementation of JavaScript written in Java"
 url="https://rhino.github.io/"
@@ -16,7 +16,7 @@ conflicts=("app-x86_64-${_realname}" "app-i686-${_realname}")
 provides=()
 options=(!strip)
 source=("rhino-all.jar::https://repo1.maven.org/maven2/org/mozilla/rhino-all/${pkgver}/rhino-all-${pkgver}.jar")
-sha512sums=('0ac68cd0e901197275631e9a71adaf3437fdcd64b432050907c5e8cc580051d237f6f596d35b635c155f71f14a745187c628d4da19da0d8c2c69e7ed1a3c374d')
+sha512sums=('a47a94fcde757fbadb9fccc9249a351e7fc5f1824ddc92cc0687099ac913347ff201ad46aa78b7ec783ca7595ce20c558e1c323ea4e6fa4e17fcce3f59f78280')
 noextract=("rhino-all.jar")
 
 package() {

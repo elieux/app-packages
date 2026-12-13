@@ -4,7 +4,7 @@ import { glob, readFile } from "fs/promises";
 
 const correctFields = "pkgbase,pkgname,epoch,pkgver,pkgrel,pkgdesc,url,arch,license,makedepends,replaces,conflicts,provides,options,source,sha512sums,noextract";
 const skipFields = ["DLAGENTS", "_dirname", "_realname", "_realver", "install", "_sha512sum"];
-const commandsDepends = { upx: "upx", unrar: "unrar", dark: "app-wix", brotli: "brotli", lessmsi: "app-lessmsi", innounp: "app-innounp", curl: "curl", "7z": "p7zip", unzip: "unzip", openssl: "openssl", python: "python", jq: "mingw-w64-ucrt-x86_64-jq", "g++": "mingw-w64-ucrt-x86_64-gcc" };
+const commandsDepends = { upx: "upx", unrar: "unrar", dark: "app-wix", brotli: "brotli", lessmsi: "app-lessmsi", innounp: "app-innounp", curl: "curl", "7z": "7zip", unzip: "unzip", openssl: "openssl", python: "python", jq: "mingw-w64-ucrt-x86_64-jq", "g++": "mingw-w64-ucrt-x86_64-gcc" };
 
 function check(file, text) {
     if (!/\nepoch=2\n/.test(text)) {
